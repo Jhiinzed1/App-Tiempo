@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiempo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#0f0f12] text-[#f1f2f6] min-h-screen flex items-center justify-center p-5">
+
+    <div class="w-full max-w-xl flex flex-col gap-5">
+
+        <header class="">
+            <h1 class="text-xl font-semibold text-[#a4b0be] mb-4">Panel de Control Climatico</h1>
+            <div class="flex gap-3">
+                <input
+                    class="flex-1 bg-[#1e1e24] border border-[#2f3542] rounded-lg px-4 py-3 text-white outline-none focus:border-[#535c68] transition-colors"
+                    type="text" id="cityInput" placeholder="Ej: Bernal, AR o Buenos Aires">
+                <button id="searchBtn"
+                    class="bg-[#2f3542] hover:bg-[#535c68] text-white font-semibold px-6 rounded-lg transition-colors">Buscar</button>
+            </div>
+        </header>
+
+        <main
+            class="bg-[#141418] border border-[#22222a] rounded-xl p-5 flex justify-between items-center max-[480px]:flex-col max-[480px]:text-center max-[480px]:gap-4">
+            <div class="location-data">
+                <h2 id="cityName" class="text-3xl font-bold">Bernal, AR</h2>
+                <p id="weatherDesc" class="text-[#a4b0be] mt-1 capitalize">Cielo despejado</p>
+            </div>
+            <div class="text-6xl font-bold">
+                <span id="tempValue">22</span><span class="text-3xl text-[#a4b0be] align-super">°C</span>
+            </div>
+        </main>
+
+        <section class="grid grid-cols-3 max-[480px]:grid-cols-1 gap-4">
+            <div class="bg-[#141418] border border-[#22222a] rounded-xl p-5 text-center">
+                <h3 class="text-xs text-[#a4b0be] uppercase tracking-wider mb-2">Sensacion Termica</h3>
+                <p class="text-2xl font-semibold"><span id="feelsLikeValue">23</span>°C</p>
+            </div>
+
+            <div class="bg-[#141418] border border-[#22222a] rounded-xl p-5 text-center">
+                <h3 class="text-xs text-[#a4b0be] uppercase tracking-wider mb-2">Humedad</h3>
+                <p class="text-2xl font-semibold"><span id="humidityValue">23</span>%</p>
+            </div>
+
+            <div class="bg-[#141418] border border-[#22222a] rounded-xl p-5 text-center">
+                <h3 class="text-xs text-[#a4b0be] uppercase tracking-wider mb-2">Viento</h3>
+                <p class="text-2xl font-semibold">
+                    <span id="windValue">10</span> <span class="text-base font-normal text-[#747d8c]">km/h</span>
+                </p>
+            </div>
+        </section>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
